@@ -1,0 +1,16 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Интерактивный атлас к эссе о географическом детерминизме и российской государственности"><title>Климат и власть — интерактивный атлас</title><link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="style.css"></head><body>
+<header><a href="#" class="brand">Климат и власть</a><nav><a href="#terrain">Модель</a><a href="#atlas">Карта</a><a href="#essay">Аргументы</a></nav></header>
+<main>
+<section class="hero" id="terrain">
+<div class="intro"><p class="label">Историко-географический атлас</p><h1>КЛИМАТ<br><em>И ВЛАСТЬ</em></h1><p>Мог ли короткий земледельческий сезон предопределить российское самодержавие?</p><a class="cta" href="#atlas">Открыть карту <span>↓</span></a></div>
+<div class="stage"><div class="sun"></div><div class="orbit"></div><canvas id="land" aria-label="Условный объёмный макет поселения у реки"></canvas><div id="fallback" hidden>Для просмотра объёмной модели нужен WebGL.</div><p class="plate label">Речная долина <br>схематический 3D-макет</p><div class="camera"><button id="turn" aria-label="Повернуть модель">↻</button><button id="play" aria-label="Приостановить вращение">Ⅱ</button></div></div>
+</section>
+<div class="scenarios"><div role="group" aria-label="Сценарии модели"><button data-mode="0">Короткий сезон</button><button data-mode="1">Долгий сезон</button><button data-mode="2">Выход на рынок</button></div><p id="scenario" aria-live="polite"></p></div>
+<section id="atlas">
+<div class="row"><div><p class="label">Исторические примеры</p><h2>География спора</h2></div><button id="reset" class="outline">Общий вид ↺</button></div>
+<div class="map-layout"><div id="map" aria-label="Карта исторических примеров"></div><aside><div id="places" role="group" aria-label="Места на карте"></div><div class="map-story" aria-live="polite"><small id="period"></small><h3 id="place"></h3><p id="evidence"></p><a id="read-case" href="#essay">К аргументу ↓</a></div></aside></div>
+<p class="note">Современная подложка OpenStreetMap. Линия между Архангельском и Москвой схематически показывает направление торговой связи.</p>
+</section>
+<section id="essay"><p class="label">Эссе к семинару</p><h2>Где климат перестаёт объяснять историю?</h2><p id="intro"></p><div id="arguments"></div><p id="conclusion"></p><details id="sources"><summary>Научная литература</summary><ol></ol></details></section>
+</main><footer><a href="#">Наверх ↑</a><a href="#sources">Источники</a></footer>
+<script src="three.js"></script><script src="leaflet.js"></script><script src="essay.js"></script><script src="scene.js"></script><script src="site.js"></script></body></html>
